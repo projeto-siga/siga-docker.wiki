@@ -1,7 +1,7 @@
 Apache utilizando certificado SSL com o Let’s Encrypt
 ==================================
 
-**Atualizado em:** 02/02/2022
+**Atualizado em:** 17/03/2022
 
 
 Sistema operacional
