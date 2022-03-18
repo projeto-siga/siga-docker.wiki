@@ -90,3 +90,7 @@ Iniciar o siga-doc
 ```
 docker-compose up
 ```
+
+Para acessá-lo, aponte o navegador Google Chrome para http://localhost:8080/siga
+
+Faça login com ZZ99999/Password1 e já poderá ver o Siga funcionando.
