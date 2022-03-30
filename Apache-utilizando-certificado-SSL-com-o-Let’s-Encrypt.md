@@ -51,12 +51,13 @@ O conteúdo do siga.conf deve ser parecido com isso:
     </Proxy>
 
 
-    ProxyPass         /         http://siga.nomedominio.uf.gov.br:8080/siga
-    ProxyPass         /sigaex   http://siga.nomedominio.uf.gov.br:8080/sigaex
-    ProxyPass         /sigawf   http://siga.nomedominio.uf.gov.br:8080/sigawf
-    ProxyPass         /ckeditor http://siga.nomedominio.uf.gov.br:8080/ckeditor
-    ProxyPass         /sigagc   http://siga.nomedominio.uf.gov.br:8080/sigagc
-    ProxyPass         /blucservice   http://siga.nomedominio.uf.gov.br:8080/blucservice
+    ProxyPass         /         http://siga.bentogoncalves.rs.gov.br:8080/siga
+    ProxyPass         /sigaex   http://siga.bentogoncalves.rs.gov.br:8080/sigaex
+    ProxyPass         /sigawf   http://siga.bentogoncalves.rs.gov.br:8080/sigawf
+    ProxyPass         /ckeditor http://siga.bentogoncalves.rs.gov.br:8080/ckeditor
+    ProxyPass         /sigagc   http://siga.bentogoncalves.rs.gov.br:8080/sigagc
+    ProxyPass         /blucservice   http://siga.bentogoncalves.rs.gov.br:8080/blucservice
+    ProxyPass         /vizservice    http://siga.bentogoncalves.rs.gov.br:8080/vizservice
 
     <Location /siga>
         ProxyPass        http://localhost:8080/siga connectiontimeout=5 timeout=300
@@ -88,6 +89,13 @@ O conteúdo do siga.conf deve ser parecido com isso:
         ProxyPass        http://localhost:8080/blucservice connectiontimeout=5 timeout=300
         ProxyPassReverse http://localhost:8080/blucservice
      </Location>
+
+
+     <Location /vizservice>
+        ProxyPass        http://localhost:8080/vizservice connectiontimeout=5 timeout=300
+        ProxyPassReverse http://localhost:8080/vizservice
+     </Location>
+
 
 
     ErrorLog /var/log/sgia_apache.error.log
