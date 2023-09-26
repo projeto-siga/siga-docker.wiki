@@ -69,7 +69,7 @@ CONTAINER ID        IMAGE               COMMAND             CREATED         STAT
 Instalação do docker-compose
 
 ```
-curl -L https://github.com/docker/compose/releases/download/1.25.5/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
+curl -L https://github.com/docker/compose/releases/download/v2.22.0/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
 ```
 Dar permissões de execução para o docker-compose
 ```
