@@ -1,3 +1,8 @@
+### É possível ver todas as propriedades possíveis de serem alteradas no sistema acessando:
+```
+https://sua_url_siga/sigaex/api/v1/test
+```
+
 ### Não permite adicionar arquivos com as seguintes extensões (Por padrão bloqueia além destes, arquivos .pdf) 
 ```
 <property name="sigaex.arquivosAuxiliares.extensoes.excecao" value=".bat,.exe,.sh,.dll"/>
@@ -31,4 +36,9 @@
 ### Remove o aviso que a base é de teste na tela do usuário trocar senha
 ```
 <property name="siga.versao.teste" value="false"/>
+```
+
+### Estampa acima do nome do subscritor, após assinado - documento assinado eletronicamente - 
+```
+<property name="sigaex.assinatura.estampar" value="true"/>
 ```
