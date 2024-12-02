@@ -85,11 +85,21 @@ Abaixo deste diretório vai ser criada a estrutura do siga-docker
 ```
 git clone https://github.com/projeto-siga/siga-docker.git siga-docker
 ```
-Iniciar o siga-doc
+Dar permissão de execução para o script
 
 ```
-docker-compose up
+chmod a+x start-sigadoc-linux.sh
 ```
+Executar o script
+
+```
+./start-sigadoc-linux.sh
+```
+
+Escolher a release com a opção 1 e depois com a opção 2, executar e passar o parâmetro quando solicitado
+
+release/11.5
+
 
 Para acessá-lo, aponte o navegador Google Chrome para http://localhost:8080/siga
 
